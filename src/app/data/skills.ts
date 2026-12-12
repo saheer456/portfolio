@@ -1,56 +1,69 @@
 export interface SkillCategory {
   title: string
-  icon: string
-  skills: { name: string; icon?: string }[]
+  icon: "radar" | "bug" | "lock" | "server"
+  skills: { name: string }[]
 }
 
 export const skillCategories: SkillCategory[] = [
   {
-    title: "Security Monitoring & Blue Team",
-    icon: "fa-shield-halved",
+    title: "SOC & Defensive Operations",
+    icon: "radar",
     skills: [
       { name: "Wazuh SIEM" },
-      { name: "Splunk (SPL)" },
-      { name: "Log Analysis" },
-      { name: "Alert Triage" },
-      { name: "Endpoint Monitoring" },
-      { name: "Incident Investigation" },
-      { name: "Detection Rules" },
+      { name: "Splunk (SPL & Dashboards)" },
+      { name: "Alert Triage & Investigation" },
+      { name: "Incident Response" },
+      { name: "Threat Hunting" },
+      { name: "MITRE ATT&CK Mapping" },
+      { name: "Windows Event Logs" },
+      { name: "Linux Log Analysis" },
+      { name: "Phishing Email Analysis" },
     ],
   },
   {
-    title: "Web & API Security",
-    icon: "fa-bug",
+    title: "VAPT & Web AppSec",
+    icon: "bug",
     skills: [
       { name: "Burp Suite" },
-      { name: "SQL Injection" },
+      { name: "PortSwigger Academy" },
       { name: "OWASP Top 10" },
-      { name: "API Testing" },
-      { name: "Access Control Testing" },
-      { name: "HTTP Analysis" },
-    ],
-  },
-  {
-    title: "Reconnaissance & Assessment",
-    icon: "fa-crosshairs",
-    skills: [
+      { name: "SQLi & XSS Testing" },
+      { name: "Auth & API Security" },
       { name: "Nmap" },
       { name: "Nuclei" },
-      { name: "Gobuster" },
-      { name: "dirsearch" },
-      { name: "Vulnerability Validation" },
+      { name: "Nessus (Intro)" },
+      { name: "OWASP ZAP & Nikto" },
+      { name: "Gobuster & Dirsearch" },
+      { name: "CVSS Scoring" },
     ],
   },
   {
-    title: "Systems & Infrastructure",
-    icon: "fa-server",
+    title: "Identity, Endpoint & Network",
+    icon: "lock",
     skills: [
+      { name: "Active Directory" },
+      { name: "BloodHound / SharpHound" },
+      { name: "Kerberos / LDAP / SMB" },
+      { name: "Microsoft Entra ID (MFA / SSO)" },
+      { name: "CrowdStrike & Defender (Lab)" },
+      { name: "Wireshark" },
+      { name: "TCP/IP & DNS" },
       { name: "Kali Linux" },
-      { name: "Docker" },
-      { name: "TCP/IP & Networking" },
-      { name: "Python" },
+      { name: "Cisco Packet Tracer" },
+    ],
+  },
+  {
+    title: "Automation, Code & Tooling",
+    icon: "server",
+    skills: [
+      { name: "Python & Flask" },
+      { name: "Docker & Docker Compose" },
+      { name: "OpenSearch" },
+      { name: "PowerShell (Basic)" },
+      { name: "SQL" },
+      { name: "JavaScript / Node.js" },
       { name: "Git & GitHub" },
-      { name: "Linux Administration" },
+      { name: "ServiceNow & Jira" },
     ],
   },
 ]

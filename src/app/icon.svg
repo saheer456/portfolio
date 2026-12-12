@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#070707"/>
+  <rect x="18" y="18" width="476" height="476" rx="96" fill="none" stroke="#c8a44a" stroke-opacity="0.45" stroke-width="10"/>
+  <!-- Corner security bracket accents -->
+  <path d="M56 128 V76 H128" fill="none" stroke="#c8a44a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M384 436 H456 V384" fill="none" stroke="#c8a44a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bold geometric SK. monogram -->
+  <text x="68" y="330" fill="#ede9e3" font-family="Arial Black, Segoe UI, system-ui, sans-serif" font-weight="900" font-size="225" letter-spacing="-10">SK</text>
+  <circle cx="422" cy="310" r="24" fill="#c8a44a"/>
+</svg>

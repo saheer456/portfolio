@@ -3,100 +3,121 @@ export interface Project {
   type: string
   description: string
   tech: string[]
-  status: "live" | "lab-in-progress" | "coming-soon"
+  status: "live" | "lab"
   url: string
+  linkLabel?: string
   gradient: string
   icon: string
 }
 
 export const flagshipProject: Project = {
-  title: "Wazuh SIEM Home Lab",
-  type: "Personal · Blue Team · Security Monitoring",
+  title: "Wazuh Security Monitoring Lab",
+  type: "SOC Operations · Self-Hosted SIEM Lab",
   description:
-    "Local SIEM environment for centralized security monitoring, endpoint telemetry, alert investigation, and detection rule analysis. Built with Wazuh, Docker, and Kali Linux.",
-  tech: ["Wazuh", "Docker", "Kali Linux", "SIEM", "Log Analysis", "Alert Triage"],
-  status: "live",
-  url: "/projects/wazuh-siem-lab",
-  gradient: "from-emerald-950 via-teal-900 to-slate-900",
-  icon: "fa-shield-halved",
+    "Deployed a single-node Wazuh SIEM environment using Docker Compose (manager, OpenSearch indexer, and dashboard). Resolved TLS certificate and resource-allocation issues, generated controlled lab telemetry from Kali Linux, and triaged resulting security alerts.",
+  tech: ["Wazuh SIEM", "Docker Compose", "OpenSearch", "Kali Linux", "Alert Triage", "MITRE ATT&CK"],
+  status: "lab",
+  url: "https://github.com/saheer456?tab=repositories",
+  linkLabel: "GitHub Repositories",
+  gradient: "from-amber-950/60 via-zinc-900 to-black",
+  icon: "radar",
 }
 
 export const otherProjects: Project[] = [
   {
-    title: "The Ringmaster's Ledger",
-    type: "Security · CTF Challenge · Web Exploitation",
+    title: "Web Application Vulnerability Scanner",
+    type: "Final-Year BCA Project · AppSec & VAPT",
     description:
-      "Hard (500 pts) multi-stage CTF challenge featuring JWT JWK (jku) injection, role-based privilege escalation, SSRF through internal microservices, and sealed ledger credential discovery.",
-    tech: ["Python", "Flask", "Docker", "JWT", "SSRF", "Nginx", "Redis"],
-    status: "live",
-    url: "https://github.com/saheer456/ctf",
-    gradient: "from-amber-950 via-red-950 to-neutral-900",
-    icon: "fa-flag",
+      "Python and Flask scanner built to test web applications for selected OWASP Top 10 weaknesses (SQLi, XSS, security headers) and prioritize findings using CVSS severity scoring.",
+    tech: ["Python", "Flask", "OWASP Top 10", "CVSS", "BeautifulSoup"],
+    status: "lab",
+    url: "/blog/web-vulnerability-scanning-python",
+    linkLabel: "Read Architecture Breakdown",
+    gradient: "from-red-950/70 via-rose-950/40 to-zinc-950",
+    icon: "bug",
   },
   {
-    title: "VulnScan",
-    type: "Security · Vulnerability Scanner",
+    title: "SOC Monitoring & Threat Hunting Drills",
+    type: "Defensive Security · Wazuh & Splunk",
     description:
-      "Web application vulnerability scanner detecting SQL injection, reflected XSS, and missing security headers with risk scoring (0–100) and an interactive Chart.js dashboard.",
-    tech: ["Python", "Flask", "BeautifulSoup", "Chart.js", "Web Security"],
-    status: "live",
-    url: "https://github.com/saheer456/vuln_scanner",
-    gradient: "from-red-950 via-rose-900 to-neutral-900",
-    icon: "fa-bug",
+      "Hands-on alert triage, Splunk SPL queries and dashboards, Windows Event ID & Linux log analysis, phishing email inspection, and MITRE ATT&CK technique mapping in training scenarios.",
+    tech: ["Splunk SPL", "Wazuh", "Windows Event Logs", "MITRE ATT&CK", "Phishing Analysis"],
+    status: "lab",
+    url: "/resume",
+    linkLabel: "View Lab & Skill Details",
+    gradient: "from-amber-950/50 via-stone-900 to-zinc-950",
+    icon: "shield",
   },
   {
-    title: "API Security Lab (crAPI)",
-    type: "Security · API Security · Lab in Progress",
+    title: "Web AppSec Testing (Burp & PortSwigger)",
+    type: "Application Security · Offensive Testing",
     description:
-      "Hands-on API security testing using crAPI in Docker. Focuses on BOLA/BFLA, authorization flaws, excessive data exposure, and business logic weaknesses using Burp Suite. Authorized lab environment only.",
-    tech: ["Docker", "Burp Suite", "crAPI", "OWASP API Top 10"],
-    status: "lab-in-progress",
-    url: "https://github.com/saheer456",
-    gradient: "from-purple-950 via-indigo-900 to-neutral-900",
-    icon: "fa-plug",
+      "Completed hands-on PortSwigger Web Security Academy labs covering SQL injection, XSS, authentication/session flaws, API security testing, and HTTP request manipulation in Burp Suite.",
+    tech: ["Burp Suite", "PortSwigger", "SQLi", "XSS", "API Security"],
+    status: "lab",
+    url: "https://github.com/saheer456?tab=repositories",
+    linkLabel: "View GitHub Profile",
+    gradient: "from-orange-950/60 via-zinc-900 to-zinc-950",
+    icon: "lock",
   },
   {
-    title: "FRIDAY",
-    type: "Other Builds · Autonomous AI Operating System",
+    title: "Active Directory & Network Security Labs",
+    type: "Identity & Network · Kali & Wireshark",
     description:
-      "Multi-agent AI assistant with semantic memory, local vector retrieval, tool orchestration, provider routing, autonomous workflows, and cloud deployment.",
-    tech: ["React", "TypeScript", "Python", "RAG", "Docker", "Cloudflare"],
+      "Lab exploration of Active Directory & Domain Controller concepts, BloodHound/SharpHound enumeration, Kerberos/LDAP/SMB, Wireshark packet inspection, and Cisco Packet Tracer topologies.",
+    tech: ["Active Directory", "BloodHound", "Wireshark", "Kali Linux", "Nmap"],
+    status: "lab",
+    url: "/blog/tryhackme-workflow-ctf",
+    linkLabel: "Read CTF Methodology",
+    gradient: "from-emerald-950/60 via-teal-950/30 to-zinc-950",
+    icon: "network",
+  },
+  {
+    title: "FRIDAY AI",
+    type: "AI Systems · Autonomous Assistant",
+    description:
+      "Multi-agent AI assistant with semantic memory, local ChromaDB RAG, multi-provider LLM routing, tool orchestration, and containerized Docker + Cloudflare deployment.",
+    tech: ["React", "TypeScript", "Python", "RAG", "Docker"],
     status: "live",
     url: "https://friday-ai.saheerkhan.app/",
-    gradient: "from-indigo-950 via-purple-900 to-slate-900",
-    icon: "fa-microchip",
+    linkLabel: "Live Site",
+    gradient: "from-indigo-950/70 via-purple-950/40 to-zinc-950",
+    icon: "cpu",
   },
   {
     title: "ZeroLogic",
-    type: "Other Builds · Interactive Learning Platform",
+    type: "Personal · Python Learning Platform",
     description:
-      "Mobile-first Python learning platform with interactive lessons, code playground, progress tracking, analytics, and Supabase-powered authentication.",
-    tech: ["React", "Supabase", "Vite", "Monaco Editor"],
+      "Mobile-first Python learning platform with interactive lessons, Monaco Editor code playground, progress tracking, and Supabase authentication.",
+    tech: ["React", "TypeScript", "Vite", "Supabase", "Monaco Editor"],
     status: "live",
     url: "https://saheer456.github.io/Zerologic/",
-    gradient: "from-slate-900 to-blue-900",
-    icon: "fa-laptop-code",
-  },
-  {
-    title: "UV Sign",
-    type: "Other Builds · Client Business Website",
-    description:
-      "High-contrast mobile-first website for a UV printing company in Kozhikode, Kerala — designed to generate client leads and showcase commercial signage services.",
-    tech: ["HTML5", "CSS3", "JavaScript", "SEO"],
-    status: "live",
-    url: "https://www.uvsign.in/",
-    gradient: "from-teal-900 to-emerald-800",
-    icon: "fa-paintbrush",
+    linkLabel: "Live Site",
+    gradient: "from-slate-900 via-blue-950/50 to-zinc-950",
+    icon: "code",
   },
   {
     title: "Carevia Foundation",
-    type: "Other Builds · Internship · Contributed Work",
+    type: "Internship · NGO Web Platform",
     description:
-      "Contributed to a platform for a Section 8 NGO focused on empowering women and improving healthcare access. Web development internship at Connectfor. [confirm role, dates, and what I personally built for Carevia].",
-    tech: ["HTML/CSS", "JavaScript"],
+      "Production website for a Section 8 NGO focused on empowering women and healthcare access, contributed to during my web development internship with Connectfor.",
+    tech: ["HTML/CSS", "JavaScript", "Full Stack"],
     status: "live",
     url: "https://www.carevia.net/",
-    gradient: "from-zinc-900 via-slate-800 to-gray-900",
-    icon: "fa-hand-holding-heart",
+    linkLabel: "Live Site",
+    gradient: "from-zinc-900 via-slate-800/60 to-zinc-950",
+    icon: "heart",
+  },
+  {
+    title: "UV Sign",
+    type: "Client · Business Website",
+    description:
+      "Mobile-first lead-generation website for a UV printing business in Kozhikode, Kerala, engineered for fast load speed and local search visibility.",
+    tech: ["HTML5", "CSS3", "JavaScript", "SEO"],
+    status: "live",
+    url: "https://www.uvsign.in/",
+    linkLabel: "Live Site",
+    gradient: "from-teal-950/70 via-emerald-950/40 to-zinc-950",
+    icon: "globe",
   },
 ]

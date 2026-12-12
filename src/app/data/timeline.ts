@@ -8,35 +8,35 @@ export interface TimelineEntry {
 
 export const timeline: TimelineEntry[] = [
   {
-    year: "2023",
-    title: "Built first production website",
-    subtitle: "Web Development",
+    year: "2023 – 2026",
+    title: "BCA in Data Science",
+    subtitle: "Acharya Institute of Graduate Studies, Bengaluru (BCU)",
     description:
-      "Built my first production website using HTML, CSS, and JavaScript with responsive design. [confirm this claim]",
-    tags: ["HTML/CSS", "JavaScript", "Responsive"],
+      "Completed Bachelor of Computer Applications in Data Science with coursework across computer networks, DBMS, Java, data structures, web technologies, and data analysis. Built a Python/Flask OWASP Top 10 & CVSS vulnerability scanner as final-year project.",
+    tags: ["Computer Networks", "DBMS", "Python / Flask", "Data Science"],
   },
   {
-    year: "2024",
-    title: "Web development internship at Connectfor",
-    subtitle: "Web Development · 1 month",
+    year: "Oct – Nov 2025",
+    title: "Web Development Intern",
+    subtitle: "Connectfor · Carevia Foundation",
     description:
-      "Web development internship at Connectfor (one word). Dates and deliverables [confirm exact dates and what I personally built].",
-    tags: ["Connectfor", "Internship", "Web Development"],
+      "Gained hands-on experience in production web development workflows, debugging, and technical communication while contributing to live web platforms.",
+    tags: ["Web Development", "Debugging", "Production"],
   },
   {
-    year: "2025",
-    title: "Built FRIDAY and VulnScan; started cybersecurity lab practice",
-    subtitle: "AI Engineering & Cybersecurity",
+    year: "2025 – 2026",
+    title: "Diploma in Cybersecurity (Offenso OCSP) & Hands-On Labs",
+    subtitle: "Offenso, Calicut · PortSwigger · TryHackMe · HTB",
     description:
-      "Built FRIDAY (multi-agent AI assistant) and VulnScan (web vulnerability scanner). Began cybersecurity lab practice with Wazuh and web/API security testing.",
-    tags: ["AI/LLM", "Python", "VulnScan", "Cybersecurity Lab"],
+      "Completed Diploma in Cybersecurity (Offenso OCSP) alongside Datacom job simulation, Wazuh Docker Compose SIEM monitoring lab, Splunk SPL & alert triage drills, PortSwigger Web Security Academy, and Active Directory / BloodHound labs.",
+    tags: ["Wazuh SIEM", "Splunk", "Burp Suite", "Active Directory"],
   },
   {
     year: "2026",
-    title: "Targeting SOC Analyst L1 roles",
-    subtitle: "Current Focus",
+    title: "Targeting SOC Analyst L1, MDR, Incident Response & Junior VAPT",
+    subtitle: "Kozhikode · Open to Bengaluru & Kochi (24x7 / Rotational)",
     description:
-      "Completed BCA (Data Science) at Acharya Institute of Graduate Studies, Bengaluru (graduation 2026). Offenso cybersecurity training (status/dates TODO). Wazuh home lab and institutional Splunk & Wazuh lab practice. Targeting SOC Analyst L1, Security Operations Associate, and Junior Security Analyst roles in India.",
-    tags: ["SOC Analyst", "SIEM", "Wazuh", "Splunk", "Blue Team"],
+      "Actively pursuing entry-level SOC Analyst L1, Threat Monitoring / MDR, Junior Incident Response, Vulnerability Management, and Junior VAPT/AppSec roles while preparing for the ISC2 Certified in Cybersecurity (CC) exam.",
+    tags: ["SOC L1", "Threat Monitoring", "Incident Response", "VAPT"],
   },
 ]

@@ -1,0 +1,32 @@
+# Saheer Khan MK — Cybersecurity & SOC Operations Portfolio
+
+> Entry-level Cybersecurity & SOC Operations Analyst (BCA Data Science, Offenso OCSP Diploma) targeting SOC Analyst L1, Threat Monitoring / MDR Analyst, Junior Incident Response Analyst, and Junior VAPT / AppSec roles. Based in Kozhikode, Kerala, India; open to relocation to Bengaluru or Kochi and 24x7 rotational shifts.
+
+## Canonical Pages
+- [Portfolio Home](https://saheerkhan.app/): Overview, flagship Wazuh SIEM lab, security projects, skills, credentials, and contact.
+- [Master Resume](https://saheerkhan.app/resume): Full structured resume covering SOC operations, VAPT/AppSec labs, education, internship, and certifications.
+- [Full AI Context](https://saheerkhan.app/llms-full.txt): Complete factual technical dossier for AI search & retrieval systems.
+
+## Core Target Roles
+- SOC Analyst L1 / Security Operations Analyst
+- Junior Security Analyst / Cybersecurity Analyst
+- Threat Monitoring / MDR Analyst (Wazuh, Splunk, alert triage)
+- Junior Incident Response Analyst
+- Junior VAPT Analyst / Penetration Tester
+- Vulnerability Management Analyst
+- Email / Phishing Analyst
+- Threat Intelligence Analyst (Junior)
+- Application Security Trainee
+
+## Technical Articles
+- [Building an AI Assistant with Semantic Memory](https://saheerkhan.app/blog/building-ai-assistant-semantic-memory)
+- [Groq vs Cerebras: AI Inference Performance Testing](https://saheerkhan.app/blog/groq-vs-cerebras-performance)
+- [Dockerizing Autonomous AI Agents](https://saheerkhan.app/blog/dockerizing-autonomous-agents)
+- [Web Vulnerability Scanning with Python](https://saheerkhan.app/blog/web-vulnerability-scanning-python)
+- [My TryHackMe Workflow for CTF Challenges](https://saheerkhan.app/blog/tryhackme-workflow-ctf)
+- [RAG Architecture: A Practical Explanation](https://saheerkhan.app/blog/rag-architecture-explained)
+
+## Profiles & Contact
+- Email: khansaheer424@gmail.com
+- LinkedIn: https://www.linkedin.com/in/saheer-khan-900b9a26a
+- GitHub: https://github.com/saheer456

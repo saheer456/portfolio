@@ -1,0 +1,42 @@
+# Saheer Khan MK — Complete Technical & Security Dossier
+
+- **Full Name:** Saheer Khan MK (also referenced as Saheer Khan)
+- **Website:** https://saheerkhan.app
+- **Email:** khansaheer424@gmail.com
+- **Location:** Kozhikode, Kerala, India (Open to relocation to Bengaluru or Kochi Infopark)
+- **Shift Availability:** Open to rotational and 24x7 SOC shifts
+- **GitHub:** https://github.com/saheer456
+- **LinkedIn:** https://www.linkedin.com/in/saheer-khan-900b9a26a
+
+## Summary
+BCA graduate in Data Science (Acharya Institute of Graduate Studies, Bengaluru, 2026) with a completed Diploma in Cybersecurity (Offenso Cybersecurity Professional / OCSP, Calicut). Hands-on experience across defensive security operations (Wazuh SIEM, Splunk SPL, alert triage, Windows Event Logs, Linux log analysis, MITRE ATT&CK mapping, phishing analysis, incident-response simulations) and web/network vulnerability assessment (Burp Suite, PortSwigger Web Security Academy, OWASP Top 10, Nmap, Nuclei, Nessus intro, OWASP ZAP, Nikto, CVSS scoring).
+
+## Target Roles
+- **Primary:** SOC Analyst L1, Security Operations Analyst, Junior Security Analyst, Cybersecurity Analyst, Threat Monitoring / MDR Analyst, Junior Incident Response Analyst
+- **Adjacent:** Junior VAPT Analyst / Penetration Tester, Vulnerability Management Analyst, Email / Phishing Analyst, Threat Intelligence Analyst (Junior), Application Security Trainee
+
+## Technical Skills
+- **SOC & Defensive Operations:** Wazuh SIEM, Splunk (SPL searches & dashboards), alert triage and investigation, Windows Event Logs, Linux log analysis, threat-hunting exercises, incident-response simulations, phishing email analysis, MITRE ATT&CK mapping
+- **Web & Vulnerability Assessment:** Burp Suite, PortSwigger Web Security Academy, OWASP Top 10, SQL injection, XSS, authentication/session testing, API security testing, HTTP request manipulation, Nmap, Nuclei, Nessus (introductory), Nikto, OWASP ZAP, Gobuster, Dirsearch, CVSS scoring
+- **Identity & Endpoint Security:** Active Directory, Domain Controller concepts, BloodHound / SharpHound (lab exposure), Kerberos, LDAP, SMB, Microsoft Entra ID, MFA, Conditional Access, SSO, CrowdStrike & Microsoft Defender (practice exposure)
+- **Network & Systems:** TCP/IP, DNS, OSI model, common ports, Wireshark, Cisco Packet Tracer, Kali Linux, Linux CLI, Windows, VirtualBox, VMware
+- **Security Testing & Password Auditing:** Metasploit fundamentals, Hydra, John the Ripper, Hashcat, Mimikatz (authorized lab exposure), OSINT, CTFs
+- **Programming & Tooling:** Python, Flask, Java, JavaScript, Node.js, SQL, PowerShell (basic), Git, GitHub, Docker, Docker Compose, OpenSearch, ServiceNow, Jira
+
+## Key Projects & Practical Labs
+1. **Wazuh Security Monitoring Lab (Wazuh, Docker Compose, Linux, OpenSearch):** Deployed a single-node Wazuh environment (manager, indexer, dashboard), resolved connectivity/TLS certificate/resource-allocation issues, generated controlled lab activity from Kali Linux, and triaged resulting alerts.
+2. **Web Application Vulnerability Scanner (Python, Flask, OWASP Top 10, CVSS):** Final-year BCA project checking web applications for selected OWASP Top 10 weaknesses and scoring findings with CVSS to support remediation prioritization.
+3. **SOC Monitoring, Threat Hunting & Incident-Response Exercises (Wazuh, Splunk):** Practised alert investigation, SPL queries, Windows Event ID & Linux log review, phishing analysis, and MITRE ATT&CK mapping.
+4. **Web Application Security Testing (Burp Suite, PortSwigger):** Practised SQLi, XSS, auth/session flaws, API testing, and HTTP request manipulation.
+5. **Active Directory & Network Security Labs:** Explored AD/DC concepts, BloodHound/SharpHound, Wireshark packet inspection, and Cisco Packet Tracer topologies alongside TryHackMe and Hack The Box rooms.
+6. **Software & AI Systems:** Built FRIDAY AI (multi-agent assistant with ChromaDB RAG & Docker), ZeroLogic (Python learning platform with React & Monaco Editor), and contributed to Carevia Foundation and UV Sign.
+
+## Experience, Education & Certifications
+- **Experience:** Web Development Intern, Connectfor (1 October 2025 – 1 November 2025)
+- **Education:** Bachelor of Computer Applications (BCA), Data Science — Acharya Institute of Graduate Studies, Bengaluru (Bangalore City University), Graduated 2026
+- **Certifications & Training:**
+  - Diploma in Cybersecurity — Offenso Cybersecurity Professional (OCSP), Offenso, Calicut
+  - ISC2 Certified in Cybersecurity (CC) — Exam scheduled for 2 December 2026
+  - Datacom Cybersecurity Job Simulation — Completed
+  - IBM Certifications: Big Data, Watson AI, and RDBMS
+  - EC-Council Cloud Computing Certification

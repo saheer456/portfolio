@@ -6,6 +6,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
+  themeColor: "#070707",
 }
 
 const syne = Syne({
@@ -17,64 +18,157 @@ const syne = Syne({
 const dmSans = DM_Sans({
   variable: "--font-dm-sans",
   subsets: ["latin"],
-  weight: ["300", "400", "500"],
+  weight: ["300", "400", "500", "700"],
 })
 
+const SITE_URL = "https://saheerkhan.app"
+
 export const metadata: Metadata = {
-  title: "Saheer Khan MK — Aspiring SOC Analyst L1 · Security Operations",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Saheer Khan MK — SOC Analyst L1 & Cybersecurity Analyst",
+    template: "%s | Saheer Khan MK",
+  },
   description:
-    "Saheer Khan MK — BCA (Data Science) graduate 2026, Kerala, India. Aspiring SOC Analyst L1 focused on security monitoring, SIEM operations (Wazuh, Splunk), endpoint telemetry, and incident investigation. Open to Bengaluru, Kochi and across India.",
+    "Saheer Khan MK — BCA Data Science graduate & Offenso OCSP Diploma holder targeting SOC Analyst L1, Threat Monitoring / MDR, Incident Response, and Junior VAPT / AppSec roles in Bengaluru & Kochi. Hands-on with Wazuh SIEM, Splunk, MITRE ATT&CK, Burp Suite, OWASP Top 10, and Python.",
   keywords: [
     "Saheer Khan MK",
+    "Saheer Khan",
     "SOC Analyst L1",
-    "Security Operations",
-    "Blue Team",
-    "Cybersecurity",
-    "Wazuh",
-    "Splunk",
-    "SIEM",
-    "Incident Investigation",
-    "CTF",
-    "Vulnerability Assessment",
-    "Security Monitoring",
-    "Kali Linux",
-    "Kerala, India",
-    "Bengaluru",
-    "Kochi",
+    "Security Operations Analyst",
+    "Junior Cybersecurity Analyst",
+    "Threat Monitoring Analyst",
+    "MDR Analyst",
+    "Junior Incident Response Analyst",
+    "Junior VAPT Analyst",
+    "Vulnerability Management Analyst",
+    "Application Security Trainee",
+    "Email Phishing Analyst",
+    "Threat Intelligence Analyst",
+    "Wazuh SIEM",
+    "Splunk SPL",
+    "MITRE ATT&CK",
+    "Burp Suite",
+    "OWASP Top 10",
+    "Offenso OCSP",
+    "Bengaluru cybersecurity",
+    "Kochi Infopark cybersecurity",
+    "Kozhikode",
   ],
-  authors: [{ name: "Saheer Khan MK" }],
+  authors: [{ name: "Saheer Khan MK", url: SITE_URL }],
+  creator: "Saheer Khan MK",
+  publisher: "Saheer Khan MK",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Saheer Khan MK — Aspiring SOC Analyst L1 · Security Operations",
+    title: "Saheer Khan MK — SOC Analyst L1 & Cybersecurity Analyst",
     description:
-      "Aspiring SOC Analyst L1 focused on security monitoring, SIEM operations (Wazuh, Splunk), endpoint telemetry, and incident investigation. Kerala, India · open to Bengaluru, Kochi.",
-    url: "https://saheerkhan.app/",
+      "Defensive security operations (Wazuh SIEM, Splunk, alert triage, MITRE ATT&CK), VAPT & Web AppSec (Burp Suite, OWASP Top 10, Nmap), and Python security automation.",
+    url: SITE_URL,
     siteName: "Saheer Khan MK",
     locale: "en_IN",
     type: "website",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Saheer Khan · Aspiring SOC Analyst L1",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Saheer Khan MK — Aspiring SOC Analyst L1 · Security Operations",
+    title: "Saheer Khan MK — SOC Analyst L1 & Cybersecurity Analyst",
     description:
-      "Aspiring SOC Analyst L1 focused on security monitoring, SIEM operations (Wazuh, Splunk), endpoint telemetry, and incident investigation. Kerala, India · open to Bengaluru, Kochi.",
-    images: ["/og-image.png"],
+      "Wazuh SIEM, Splunk SPL, Incident Response, MITRE ATT&CK, Burp Suite, OWASP Top 10 & Python security tooling. Open to Bengaluru & Kochi.",
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
-  metadataBase: new URL("https://saheerkhan.app/"),
-  alternates: {
-    canonical: "/",
-  },
+  category: "Cybersecurity",
+}
+
+const globalJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": `${SITE_URL}/#person`,
+      name: "Saheer Khan MK",
+      alternateName: ["Saheer Khan", "Saheer Khan M K"],
+      url: SITE_URL,
+      email: "mailto:khansaheer424@gmail.com",
+      jobTitle: "SOC Analyst L1 & Cybersecurity Analyst",
+      description:
+        "Entry-level Cybersecurity & SOC Operations Analyst with a BCA in Data Science and Diploma in Cybersecurity (Offenso OCSP). Experienced in Wazuh SIEM, Splunk SPL, alert triage, MITRE ATT&CK mapping, incident response drills, and OWASP Top 10 web vulnerability testing.",
+      sameAs: [
+        "https://github.com/saheer456",
+        "https://www.linkedin.com/in/saheer-khan-900b9a26a",
+      ],
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Kozhikode",
+        addressRegion: "Kerala",
+        addressCountry: "IN",
+      },
+      workLocation: [
+        { "@type": "City", name: "Bengaluru" },
+        { "@type": "City", name: "Kochi" },
+      ],
+      alumniOf: {
+        "@type": "CollegeOrUniversity",
+        name: "Acharya Institute of Graduate Studies, Bengaluru",
+      },
+      hasCredential: [
+        {
+          "@type": "EducationalOccupationalCredential",
+          name: "Diploma in Cybersecurity (Offenso OCSP)",
+          credentialCategory: "Diploma",
+          recognizedBy: { "@type": "Organization", name: "Offenso, Calicut" },
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          name: "Bachelor of Computer Applications (BCA) in Data Science",
+          credentialCategory: "Bachelor Degree",
+        },
+      ],
+      knowsAbout: [
+        "Security Operations Center (SOC)",
+        "Wazuh SIEM",
+        "Splunk SPL",
+        "Alert Triage",
+        "Incident Response",
+        "Threat Hunting",
+        "MITRE ATT&CK",
+        "Phishing Email Analysis",
+        "Vulnerability Assessment and Penetration Testing (VAPT)",
+        "OWASP Top 10",
+        "Burp Suite",
+        "PortSwigger Web Security Academy",
+        "Nmap",
+        "Nuclei",
+        "Nessus",
+        "Active Directory Security",
+        "BloodHound",
+        "Wireshark",
+        "Python",
+        "Flask",
+        "Docker",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: "Saheer Khan MK — Cybersecurity Portfolio",
+      description:
+        "Portfolio, security labs, technical articles, and resume of Saheer Khan MK (SOC Analyst L1, Threat Monitoring, Incident Response, VAPT).",
+      publisher: { "@id": `${SITE_URL}/#person` },
+      inLanguage: "en-IN",
+    },
+  ],
 }
 
 export default function RootLayout({
@@ -87,63 +181,13 @@ export default function RootLayout({
       lang="en-IN"
       className={`${syne.variable} ${dmSans.variable} h-full antialiased`}
     >
-      <head>
-        <link
-          rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-        />
-        <meta name="theme-color" content="#070707" />
+      <body className="min-h-full flex flex-col">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Person",
-              name: "Saheer Khan MK",
-              givenName: "Saheer Khan",
-              familyName: "MK",
-              jobTitle: "Aspiring SOC Analyst L1 · Security Operations",
-              description:
-                "BCA (Data Science) graduate 2026 from Acharya Institute of Graduate Studies, Bengaluru. Aspiring SOC Analyst L1 focused on security monitoring, SIEM operations (Wazuh, Splunk), endpoint telemetry, and incident investigation. Kerala, India · open to Bengaluru, Kochi and across India.",
-              url: "https://saheerkhan.app/",
-              sameAs: [
-                "https://www.linkedin.com/in/saheer-khan-900b9a26a",
-                "https://github.com/saheer456",
-                "https://github.com/saheer456/ctf",
-              ],
-              email: "khansaheer424@gmail.com",
-              telephone: "+919778550480",
-              address: {
-                "@type": "PostalAddress",
-                addressLocality: "Kozhikode",
-                addressRegion: "Kerala",
-                addressCountry: "India",
-              },
-              knowsAbout: [
-                "Security Monitoring",
-                "SIEM",
-                "Wazuh",
-                "Splunk",
-                "Log Analysis",
-                "Alert Triage",
-                "Incident Investigation",
-                "Vulnerability Assessment",
-                "Web Security",
-                "API Security",
-                "CTF",
-                "Docker",
-                "Kali Linux",
-                "Python",
-              ],
-              alumniOf: {
-                "@type": "CollegeOrUniversity",
-                name: "Acharya Institute of Graduate Studies",
-              },
-            }),
-          }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(globalJsonLd) }}
         />
-      </head>
-      <body className="min-h-full flex flex-col">{children}</body>
+        {children}
+      </body>
     </html>
   )
 }
