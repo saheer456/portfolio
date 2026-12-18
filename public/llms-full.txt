@@ -37,7 +37,6 @@ BCA graduate in Data Science (Acharya Institute of Graduate Studies, Bengaluru, 
 - **Education:** Bachelor of Computer Applications (BCA), Data Science — Acharya Institute of Graduate Studies, Bengaluru (Bangalore City University), Graduated 2026
 - **Certifications & Training:**
   - Diploma in Cybersecurity — Offenso Cybersecurity Professional (OCSP), Offenso, Calicut
-  - ISC2 Certified in Cybersecurity (CC) — Exam scheduled for 2 December 2026
   - Datacom Cybersecurity Job Simulation — Completed
   - IBM Certifications: Big Data, Watson AI, and RDBMS
   - EC-Council Cloud Computing Certification

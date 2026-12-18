@@ -36,7 +36,7 @@ export const timeline: TimelineEntry[] = [
     title: "Targeting SOC Analyst L1, MDR, Incident Response & Junior VAPT",
     subtitle: "Kozhikode · Open to Bengaluru & Kochi (24x7 / Rotational)",
     description:
-      "Actively pursuing entry-level SOC Analyst L1, Threat Monitoring / MDR, Junior Incident Response, Vulnerability Management, and Junior VAPT/AppSec roles while preparing for the ISC2 Certified in Cybersecurity (CC) exam.",
+      "Actively pursuing entry-level SOC Analyst L1, Threat Monitoring / MDR, Junior Incident Response, Vulnerability Management, and Junior VAPT/AppSec roles.",
     tags: ["SOC L1", "Threat Monitoring", "Incident Response", "VAPT"],
   },
 ]

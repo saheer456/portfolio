@@ -105,23 +105,23 @@ export default function WazuhCaseStudy() {
                   </marker>
                 </defs>
                 {/* Nodes */}
-                <g fill="#0d0d0d" stroke="#c8a44a" stroke-width="2">
+                <g fill="#0d0d0d" stroke="#c8a44a" strokeWidth="2">
                   <rect x="40" y="60" width="120" height="100" rx="8" />
                   <rect x="220" y="60" width="120" height="100" rx="8" />
                   <rect x="400" y="40" width="120" height="100" rx="8" />
                   <rect x="560" y="60" width="100" height="100" rx="8" />
                 </g>
-                <text x="100" y="110" text-anchor="middle" fill="#ede9e3" font-size="13" font-family="DM Sans, sans-serif">Endpoint VM</text>
-                <text x="280" y="110" text-anchor="middle" fill="#ede9e3" font-size="13" font-family="DM Sans, sans-serif">Wazuh Agent</text>
-                <text x="460" y="90" text-anchor="middle" fill="#ede9e3" font-size="13" font-family="DM Sans, sans-serif">Wazuh Manager</text>
-                <text x="610" y="110" text-anchor="middle" fill="#ede9e3" font-size="13" font-family="DM Sans, sans-serif">Dashboard</text>
+                <text x="100" y="110" textAnchor="middle" fill="#ede9e3" fontSize="13" fontFamily="DM Sans, sans-serif">Endpoint VM</text>
+                <text x="280" y="110" textAnchor="middle" fill="#ede9e3" fontSize="13" fontFamily="DM Sans, sans-serif">Wazuh Agent</text>
+                <text x="460" y="90" textAnchor="middle" fill="#ede9e3" fontSize="13" fontFamily="DM Sans, sans-serif">Wazuh Manager</text>
+                <text x="610" y="110" textAnchor="middle" fill="#ede9e3" fontSize="13" fontFamily="DM Sans, sans-serif">Dashboard</text>
                 {/* Arrows */}
-                <line x1="160" y1="110" x2="220" y2="110" stroke="#c8a44a" stroke-width="2" marker-end="url(#arrow)" />
-                <line x1="340" y1="110" x2="400" y2="90" stroke="#c8a44a" stroke-width="2" marker-end="url(#arrow)" />
-                <line x1="520" y1="90" x2="560" y2="110" stroke="#c8a44a" stroke-width="2" marker-end="url(#arrow)" />
-                <text x="190" y="100" fill="#8a8a8a" font-size="11" font-family="DM Sans, sans-serif">telemetry</text>
-                <text x="360" y="78" fill="#8a8a8a" font-size="11" font-family="DM Sans, sans-serif">alerts</text>
-                <text x="530" y="78" fill="#8a8a8a" font-size="11" font-family="DM Sans, sans-serif">view</text>
+                <line x1="160" y1="110" x2="220" y2="110" stroke="#c8a44a" strokeWidth="2" markerEnd="url(#arrow)" />
+                <line x1="340" y1="110" x2="400" y2="90" stroke="#c8a44a" strokeWidth="2" markerEnd="url(#arrow)" />
+                <line x1="520" y1="90" x2="560" y2="110" stroke="#c8a44a" strokeWidth="2" markerEnd="url(#arrow)" />
+                <text x="190" y="100" fill="#8a8a8a" fontSize="11" fontFamily="DM Sans, sans-serif">telemetry</text>
+                <text x="360" y="78" fill="#8a8a8a" fontSize="11" fontFamily="DM Sans, sans-serif">alerts</text>
+                <text x="530" y="78" fill="#8a8a8a" fontSize="11" fontFamily="DM Sans, sans-serif">view</text>
               </svg>
               <p className="text-[0.65rem] text-[#5a5a5a] mt-3 text-center">
                 Endpoint VM → Wazuh Agent → Wazuh Manager → Indexer → Dashboard

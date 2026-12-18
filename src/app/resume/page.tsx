@@ -256,7 +256,6 @@ export default function ResumePage() {
               </h2>
               <ul className="space-y-2 text-sm text-[#b5b5b5]">
                 <li>• Diploma in Cybersecurity — Offenso Cybersecurity Professional (OCSP), Offenso, Calicut</li>
-                <li>• ISC2 Certified in Cybersecurity (CC) — Exam scheduled for 2 December 2026 (in progress)</li>
                 <li>• Datacom Cybersecurity Job Simulation — Completed</li>
                 <li>• IBM Certifications: Big Data, Watson AI, and RDBMS</li>
                 <li>• EC-Council Cloud Computing Certification</li>

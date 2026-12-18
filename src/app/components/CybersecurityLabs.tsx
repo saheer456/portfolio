@@ -40,7 +40,6 @@ const labCards = [
     items: [
       "Diploma in Cybersecurity — Offenso Cybersecurity Professional (OCSP)",
       "BCA in Data Science (2026) — Acharya Institute of Graduate Studies, Bengaluru",
-      "ISC2 Certified in Cybersecurity (CC) — Exam scheduled Dec 2026",
       "Datacom Cybersecurity Job Simulation (Completed) · IBM & EC-Council certs",
     ],
   },
