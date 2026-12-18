@@ -9,6 +9,8 @@ export const skillCategories: SkillCategory[] = [
     title: "SOC & Defensive Operations",
     icon: "radar",
     skills: [
+      { name: "Microsoft Sentinel" },
+      { name: "Azure Log Analytics & KQL" },
       { name: "Wazuh SIEM" },
       { name: "Splunk (SPL & Dashboards)" },
       { name: "Alert Triage & Investigation" },

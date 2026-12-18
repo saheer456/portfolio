@@ -16,7 +16,7 @@ BCA graduate in Data Science (Acharya Institute of Graduate Studies, Bengaluru, 
 - **Adjacent:** Junior VAPT Analyst / Penetration Tester, Vulnerability Management Analyst, Email / Phishing Analyst, Threat Intelligence Analyst (Junior), Application Security Trainee
 
 ## Technical Skills
-- **SOC & Defensive Operations:** Wazuh SIEM, Splunk (SPL searches & dashboards), alert triage and investigation, Windows Event Logs, Linux log analysis, threat-hunting exercises, incident-response simulations, phishing email analysis, MITRE ATT&CK mapping
+- **SOC & Defensive Operations:** Microsoft Sentinel, Azure Log Analytics (KQL), Sentinel Workbooks, Wazuh SIEM, Splunk (SPL searches & dashboards), alert triage and investigation, Windows Event Logs, Linux log analysis, threat-hunting exercises, incident-response simulations, phishing email analysis, MITRE ATT&CK mapping
 - **Web & Vulnerability Assessment:** Burp Suite, PortSwigger Web Security Academy, OWASP Top 10, SQL injection, XSS, authentication/session testing, API security testing, HTTP request manipulation, Nmap, Nuclei, Nessus (introductory), Nikto, OWASP ZAP, Gobuster, Dirsearch, CVSS scoring
 - **Identity & Endpoint Security:** Active Directory, Domain Controller concepts, BloodHound / SharpHound (lab exposure), Kerberos, LDAP, SMB, Microsoft Entra ID, MFA, Conditional Access, SSO, CrowdStrike & Microsoft Defender (practice exposure)
 - **Network & Systems:** TCP/IP, DNS, OSI model, common ports, Wireshark, Cisco Packet Tracer, Kali Linux, Linux CLI, Windows, VirtualBox, VMware
@@ -24,7 +24,8 @@ BCA graduate in Data Science (Acharya Institute of Graduate Studies, Bengaluru, 
 - **Programming & Tooling:** Python, Flask, Java, JavaScript, Node.js, SQL, PowerShell (basic), Git, GitHub, Docker, Docker Compose, OpenSearch, ServiceNow, Jira
 
 ## Key Projects & Practical Labs
-1. **Wazuh Security Monitoring Lab (Wazuh, Docker Compose, Linux, OpenSearch):** Deployed a single-node Wazuh environment (manager, indexer, dashboard), resolved connectivity/TLS certificate/resource-allocation issues, generated controlled lab activity from Kali Linux, and triaged resulting alerts.
+1. **Cloud-Based SOC Home Lab & Honeypot Deployment (Microsoft Sentinel, Azure Log Analytics, KQL, Sentinel Workbooks):** Deployed an isolated Azure Windows VM honeypot connected to Log Analytics Workspace and Microsoft Sentinel to ingest unauthorized login attempts, enrich attacker source IPs with geolocation data, and visualize global attack origins via a custom attack map workbook.
+2. **Wazuh Security Monitoring Lab (Wazuh, Docker Compose, Linux, OpenSearch):** Deployed a single-node Wazuh environment (manager, indexer, dashboard), resolved connectivity/TLS certificate/resource-allocation issues, generated controlled lab activity from Kali Linux, and triaged resulting alerts.
 2. **Web Application Vulnerability Scanner (Python, Flask, OWASP Top 10, CVSS):** Final-year BCA project checking web applications for selected OWASP Top 10 weaknesses and scoring findings with CVSS to support remediation prioritization.
 3. **SOC Monitoring, Threat Hunting & Incident-Response Exercises (Wazuh, Splunk):** Practised alert investigation, SPL queries, Windows Event ID & Linux log review, phishing analysis, and MITRE ATT&CK mapping.
 4. **Web Application Security Testing (Burp Suite, PortSwigger):** Practised SQLi, XSS, auth/session flaws, API testing, and HTTP request manipulation.

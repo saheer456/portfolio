@@ -4,11 +4,12 @@ import { IconRadar, IconBug, IconTerminal, IconAward } from "./Icons"
 const labCards = [
   {
     title: "SOC & Threat Monitoring",
-    subtitle: "Wazuh · Splunk · MITRE ATT&CK",
+    subtitle: "Sentinel · Wazuh · Splunk · MITRE ATT&CK",
     icon: IconRadar,
     items: [
+      "Cloud SOC home lab & Azure Windows VM honeypot with Microsoft Sentinel + Workbooks",
       "Single-node Wazuh SIEM lab via Docker Compose (manager, indexer, dashboard)",
-      "Splunk SPL searches, alert triage & Windows Event ID / Linux log analysis",
+      "Splunk SPL searches, KQL queries, alert triage & Windows Event ID / Linux log analysis",
       "Phishing email header & payload inspection with MITRE ATT&CK mapping",
     ],
   },

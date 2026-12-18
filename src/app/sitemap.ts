@@ -6,7 +6,7 @@ export const dynamic = "force-static"
 const SITE_URL = "https://saheerkhan.app"
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date("2026-12-12")
+  const now = new Date("2026-12-18")
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {

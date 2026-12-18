@@ -19,6 +19,7 @@
 - Application Security Trainee
 
 ## Technical Articles
+- [Cloud-Based SOC Home Lab & Honeypot Deployment (Microsoft Sentinel)](https://saheerkhan.app/blog/microsoft-sentinel-soc-honeypot-lab)
 - [Building an AI Assistant with Semantic Memory](https://saheerkhan.app/blog/building-ai-assistant-semantic-memory)
 - [Groq vs Cerebras: AI Inference Performance Testing](https://saheerkhan.app/blog/groq-vs-cerebras-performance)
 - [Dockerizing Autonomous AI Agents](https://saheerkhan.app/blog/dockerizing-autonomous-agents)

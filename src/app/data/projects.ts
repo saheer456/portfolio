@@ -25,6 +25,18 @@ export const flagshipProject: Project = {
 
 export const otherProjects: Project[] = [
   {
+    title: "Cloud SOC Home Lab & Honeypot (Microsoft Sentinel)",
+    type: "Cloud Security · Azure SIEM & Threat Detection",
+    description:
+      "Deployed an isolated Azure Windows VM honeypot connected to Log Analytics Workspace and Microsoft Sentinel to ingest unauthorized login telemetry, enrich attacker IPs with geolocation data, and visualize live attack origins via Sentinel Workbooks.",
+    tech: ["Microsoft Sentinel", "Azure Log Analytics", "KQL", "Sentinel Workbooks", "Windows Honeypot"],
+    status: "lab",
+    url: "/blog/microsoft-sentinel-soc-honeypot-lab",
+    linkLabel: "Read Lab Architecture",
+    gradient: "from-sky-950/70 via-blue-950/40 to-zinc-950",
+    icon: "shield",
+  },
+  {
     title: "Web Application Vulnerability Scanner",
     type: "Final-Year BCA Project · AppSec & VAPT",
     description:

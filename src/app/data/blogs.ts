@@ -10,6 +10,57 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    title: "Cloud-Based SOC Home Lab & Honeypot Deployment (Microsoft Sentinel)",
+    slug: "microsoft-sentinel-soc-honeypot-lab",
+    excerpt:
+      "Deploying an isolated Azure Windows VM honeypot with Log Analytics Workspace and Microsoft Sentinel to capture brute-force attempts, enrich attacker IPs, and build a real-time attack map.",
+    date: "2026-12-18",
+    readTime: "7 min",
+    keywords: [
+      "Microsoft Sentinel",
+      "Azure Log Analytics",
+      "SOC Home Lab",
+      "Windows Honeypot",
+      "KQL",
+      "SIEM",
+      "Threat Detection",
+      "Sentinel Workbook",
+    ],
+    content: `
+<p>Designed and deployed a live, cloud-based Security Operations Center (SOC) home lab on <strong>Microsoft Azure</strong> to observe, ingest, and visualize real-world automated attacks. By exposing an isolated Windows Virtual Machine (VM) as a controlled honeypot and integrating it with <strong>Microsoft Sentinel</strong> and an Azure <strong>Log Analytics Workspace</strong>, the lab captures unauthorized remote login attempts, enriches source IPs with geolocation metadata, and maps attacker infrastructure in real time.</p>
+
+<h3>Project Objectives</h3>
+<ul>
+  <li>Provision a cloud virtual machine in Microsoft Azure configured strictly as an isolated honeypot environment.</li>
+  <li>Centralize Windows security event telemetry into an Azure <strong>Log Analytics Workspace</strong>.</li>
+  <li>Integrate <strong>Microsoft Sentinel</strong> (SIEM) to ingest, query, and analyze failed authentication events.</li>
+  <li>Enrich raw IP logs with geographic metadata and build an interactive <strong>attack map</strong> dashboard.</li>
+</ul>
+
+<h3>Architecture &amp; Implementation Phases</h3>
+
+<h4>Phase 1: Azure Environment &amp; Honeypot Provisioning</h4>
+<p>Created a dedicated resource group and deployed a Windows Virtual Machine inside an Azure subscription. Configured network exposure intentionally so the VM was reachable from the public internet to attract automated brute-force scanners and bots, while keeping all lab resources isolated from personal networks and decommissioning the environment after data collection.</p>
+
+<h4>Phase 2: Log Collection &amp; Sentinel Integration</h4>
+<p>Set up an Azure <strong>Log Analytics Workspace</strong> as the central repository for system telemetry and connected it to <strong>Microsoft Sentinel</strong>. Configured log forwarding from the Windows VM so security events—specifically failed login attempts—flowed continuously into Sentinel for centralized analysis.</p>
+
+<h4>Phase 3: Threat Querying &amp; Geolocation Enrichment</h4>
+<p>Queried ingested security logs inside Microsoft Sentinel to isolate failed login attempts and extract attacker source IP addresses. Paired those IP addresses with a geolocation dataset to resolve country, region, latitude, and longitude metadata for each attack source.</p>
+
+<h4>Phase 4: Real-Time Attack Map Visualization</h4>
+<p>Configured a custom <strong>Microsoft Sentinel Workbook</strong> (JSON-based) to transform raw log queries into a geographic attack map highlighting real-time attacker origins, failed login volumes, and geographic distribution.</p>
+
+<h3>Key Skills Demonstrated</h3>
+<ul>
+  <li><strong>SIEM Administration:</strong> End-to-end setup of a cloud-native SIEM (Microsoft Sentinel) linked to a Log Analytics Workspace.</li>
+  <li><strong>Log Analysis &amp; Threat Hunting:</strong> Filtering high-volume failed authentication logs to surface external brute-force activity.</li>
+  <li><strong>Incident Visualization:</strong> Translating raw security telemetry into SOC-ready visual dashboards and attack maps.</li>
+  <li><strong>Cloud Security Awareness:</strong> Observing firsthand how rapidly an internet-facing Windows VM draws automated scanning and credential-stuffing traffic.</li>
+</ul>
+    `
+  },
+  {
     title: "Building an AI Assistant with Semantic Memory",
     slug: "building-ai-assistant-semantic-memory",
     excerpt:

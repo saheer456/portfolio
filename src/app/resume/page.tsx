@@ -25,7 +25,7 @@ const skillGroups = [
   {
     label: "SOC & Defensive Operations",
     items:
-      "Wazuh SIEM, Splunk (SPL searches & dashboards), Alert triage & investigation, Windows Event Logs, Linux log analysis, Threat-hunting exercises, Incident-response simulations, Phishing email analysis, MITRE ATT&CK mapping",
+      "Microsoft Sentinel, Azure Log Analytics (KQL), Sentinel Workbooks, Wazuh SIEM, Splunk (SPL searches & dashboards), Alert triage & investigation, Windows Event Logs, Linux log analysis, Threat-hunting exercises, Incident-response simulations, Phishing email analysis, MITRE ATT&CK mapping",
   },
   {
     label: "Web & Vulnerability Assessment",
@@ -55,6 +55,12 @@ const skillGroups = [
 ]
 
 const labs = [
+  {
+    title: "Cloud-Based SOC Home Lab & Honeypot Deployment",
+    stack: "Microsoft Sentinel, Azure Log Analytics, KQL, Sentinel Workbooks, Windows VM",
+    detail:
+      "Deployed an isolated Azure Windows VM honeypot and integrated it with Log Analytics Workspace and Microsoft Sentinel to ingest unauthorized login telemetry, enrich attacker source IPs with geolocation data, and visualize live attack origins via a custom Sentinel attack map workbook.",
+  },
   {
     title: "Wazuh Security Monitoring Lab",
     stack: "Wazuh, Docker Compose, Linux, OpenSearch",
